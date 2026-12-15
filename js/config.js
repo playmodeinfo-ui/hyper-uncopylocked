@@ -18,13 +18,13 @@ window.HU = {
       name: "Pets RNG UPD 5",
       price: 100,
       currency: "Robux",
-      image: "assets/pets-rng-upd5.svg",image: "assets/pets-rng-upd5.svg",", // replace with your real image, e.g. assets/pets-rng-upd5.png
+      image: "assets/pets-rng-upd5.png",
       category: "Other",
       info: { Leaked: "No", Working: "Yes", Paid: "Yes", Quality: "11/10", For: "Anything" }
     }
   ],
   team: [
-    { name: "Maxi", role: "Founder", avatar: "", bio: "maxi is a amzing developer he is good in making games and big games on exmaple unity and roblox studio and website ", color: "#39ff88" },
-    { name: "error_name19483", role: "Founder", avatar: "", bio: "Error_name19483 is good with building anything to robots to games to amazing stuff", color: "#b46cff" }
+    { name: "Maxi", role: "Founder / Team Member", avatar: "", bio: "Edit Maxi's biography in js/config.js.", color: "#39ff88" },
+    { name: "error_name19483", role: "Team Member", avatar: "", bio: "Edit this biography in js/config.js.", color: "#b46cff" }
   ]
 };
