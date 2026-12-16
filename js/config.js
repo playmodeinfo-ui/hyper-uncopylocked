@@ -18,7 +18,7 @@ window.HU = {
       name: "Pets RNG UPD 5",
       price: 100,
       currency: "Robux",
-      image: "assets/pets-rng-upd5.png",
+      image: "assets/pets-rng-upd5.jpg",
       category: "Other",
       info: { Leaked: "No", Working: "Yes", Paid: "Yes", Quality: "11/10", For: "Anything" }
     }
